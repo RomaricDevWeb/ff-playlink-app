@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banniere.webp" alt="FF PLAYLINK : ton squad n’est pas loin" width="100%">
+  <img src="images/banniere.webp" alt="FF PLAYLINK : ta squad n’est pas loin" width="100%">
 </p>
 
 <h1 align="center">FF PLAYLINK</h1>
@@ -8,13 +8,13 @@
 L’application Android qui réunit les joueurs de Free Fire.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.3.0-FFB21A?style=for-the-badge&labelColor=0B0808" alt="Version 1.3.0">
+  <img src="https://img.shields.io/badge/version-1.4.0-FFB21A?style=for-the-badge&labelColor=0B0808" alt="Version 1.4.0">
   <img src="https://img.shields.io/badge/Android-7.0_et_plus-FF7A08?style=for-the-badge&labelColor=0B0808&logo=android&logoColor=FFB21A" alt="Android 7.0 et plus">
   <img src="https://img.shields.io/badge/gratuit-sans_pub-FFB21A?style=for-the-badge&labelColor=0B0808" alt="Gratuit, sans publicité">
 </p>
 
 <p align="center">
-  <a href="https://github.com/RomaricDevWeb/ff-playlink-app/raw/main/ff-playlink-1.3.0.apk"><img src="images/telecharger.png" alt="Télécharger l’APK de FF PLAYLINK" width="360"></a><br>
+  <a href="https://github.com/RomaricDevWeb/ff-playlink-app/raw/main/ff-playlink-1.4.0.apk"><img src="images/telecharger.png" alt="Télécharger l’APK de FF PLAYLINK" width="360"></a><br>
   <sub><a href="#installer">Comment l’installer ?</a> · <a href="#télécharger">Toutes les versions</a></sub>
 </p>
 
@@ -25,7 +25,7 @@ L’application Android qui réunit les joueurs de Free Fire.</p>
 Jouer seul, c’est souvent perdre seul. **FF PLAYLINK** t’aide à trouver des coéquipiers, à parler avec eux et à garder ta guilde soudée,
 sans jongler entre trois applications.
 
-Tu crées ton profil avec ton UID Free Fire, ton rang et ta guilde. Ensuite, tu cherches un squad, tu ajoutes des amis, tu discutes, tu
+Tu crées ton profil avec ton UID Free Fire, ton rang et ta guilde. Ensuite, tu cherches une squad, tu ajoutes des amis, tu discutes, tu
 appelles, tu fixes l’heure de la prochaine partie.
 
 <p align="center">
@@ -48,11 +48,11 @@ appelles, tu fixes l’heure de la prochaine partie.
 | | |
 |---|---|
 | ⚡ **Squad express** | Choisis un mode : l’application réunit jusqu’à quatre joueurs de ton niveau et ouvre leur discussion. |
-| 📰 **Fil d’actualité** | Écris, partage un moment en photo, lance un défi, cherche un squad, pose un sondage. |
+| 📰 **Fil d’actualité** | Écris, partage un moment en photo, lance un défi, cherche une squad, pose un sondage. |
 | 🐺 **Guildes et groupes** | Jusqu’à 100 membres, un chef, des responsables, une annonce, un code d’entrée. |
 | 📅 **Rendez-vous de guilde** | Fixe un jour et une heure. Chacun répond « Je viens », et un rappel part un quart d’heure avant. |
-| 💬 **Messages** | Des discussions privées, avec photos, réponses et réactions. |
-| 🎙️ **Appels vocaux** | Appelle un ami, ou ouvre un salon jusqu’à 10 personnes. Rien n’est enregistré. |
+| 💬 **Messages** | Des discussions privées, avec messages vocaux, photos, réponses et réactions. |
+| 🎙️ **Appels vocaux** | Appelle un ami, ou ouvre un salon jusqu’à 10 personnes. Les appels ne sont jamais enregistrés. |
 | 🪪 **Carte de joueur** | Une belle image avec ton rang et un code à scanner, à envoyer où tu veux. |
 | 📡 **Radar** | Vois les membres à moins de 100 m qui partagent aussi leur position. |
 | 🔎 **Recherche** | Retrouve un membre par son pseudo ou par son UID. |
@@ -88,24 +88,25 @@ Les mises à jour s’installent par-dessus, sans rien perdre : l’application 
 
 ## Télécharger
 
-**Nouveautés de la 1.3.0**
+**Nouveautés de la 1.4.0**
 
-- Squad express : trouve des coéquipiers de ton niveau tout de suite
-- Rendez-vous de guilde : fixe l’heure, chacun dit s’il vient
-- Ta carte de joueur, à partager avec un code à scanner
-- Un fil d’actualité plus simple : écris, ajoute ta photo, publie
-- Tu es prévenu quand une nouvelle version est prête
+- Messages vocaux : garde le doigt sur le micro et parle, dans tes discussions et tes groupes
+- Partager ta carte marche de nouveau, même avec ta propre photo
+- Photos : elles arrivent seules, même quand le réseau est faible
+- Radar plus rapide : les joueurs proches apparaissent en quelques secondes
+- Squad express, rendez-vous de guilde, et on dit bien « une squad » partout
 
 | Version | Date | Taille | Fichier |
 |---|---|---|---|
+| **1.4.0** | 29 décembre 2026 | 26 Mo | [⬇️ ff-playlink-1.4.0.apk](https://github.com/RomaricDevWeb/ff-playlink-app/raw/main/ff-playlink-1.4.0.apk) |
 | **1.3.0** | 29 décembre 2026 | 26 Mo | [⬇️ ff-playlink-1.3.0.apk](https://github.com/RomaricDevWeb/ff-playlink-app/raw/main/ff-playlink-1.3.0.apk) |
 
 <details>
 <summary>Vérifier le fichier téléchargé</summary>
 
-Empreinte SHA-256 de la 1.3.0 :
+Empreinte SHA-256 de la 1.4.0 :
 
-`58b8722e8f7a4951ac0a9769a8062d06522c631236c501e933e28894695d1e12`
+`af6dc350e732ee5174a1001c98eeb6019bc98cb072bc6e2945f89abda90d092b`
 
 </details>
 

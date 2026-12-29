@@ -1,12 +1,12 @@
 {
-  "code": 14,
+  "code": 15,
   "minimum": 0,
-  "name": "1.3.0",
+  "name": "1.4.0",
   "notes": [
-    "Squad express : trouve des coéquipiers de ton niveau tout de suite",
-    "Rendez-vous de guilde : fixe l’heure, chacun dit s’il vient",
-    "Ta carte de joueur, à partager avec un code à scanner",
-    "Un fil d’actualité plus simple : écris, ajoute ta photo, publie",
-    "Tu es prévenu quand une nouvelle version est prête"
+    "Messages vocaux : garde le doigt sur le micro et parle, dans tes discussions et tes groupes",
+    "Partager ta carte marche de nouveau, même avec ta propre photo",
+    "Photos : elles arrivent seules, même quand le réseau est faible",
+    "Radar plus rapide : les joueurs proches apparaissent en quelques secondes",
+    "Squad express, rendez-vous de guilde, et on dit bien « une squad » partout"
   ]
 }
