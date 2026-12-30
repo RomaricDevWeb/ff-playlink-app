@@ -1,12 +1,19 @@
 {
-  "code": 15,
+  "code": 17,
   "minimum": 0,
-  "name": "1.4.0",
+  "name": "1.5.0",
   "notes": [
-    "Messages vocaux : garde le doigt sur le micro et parle, dans tes discussions et tes groupes",
-    "Partager ta carte marche de nouveau, même avec ta propre photo",
-    "Photos : elles arrivent seules, même quand le réseau est faible",
-    "Radar plus rapide : les joueurs proches apparaissent en quelques secondes",
-    "Squad express, rendez-vous de guilde, et on dit bien « une squad » partout"
+    "Le fil est ouvert à tous, photos comprises ; choisis « Mes amis » quand tu préfères",
+    "Inscription plus simple : plus besoin de confirmer ton adresse e-mail",
+    "« Je viens » ouvre une discussion pour organiser la partie",
+    "Profil : une médaille pour ton niveau, un drapeau pour ta guilde, et ton serveur Free Fire",
+    "Un nouveau logo, une page Paramètres, et l’application parle aussi anglais"
+  ],
+  "notesEn": [
+    "The feed is open to everyone, photos included; choose “My friends” when you prefer",
+    "Easier sign-up: no need to confirm your email address any more",
+    "“I’m in” opens a chat to set up the game",
+    "Profile: a medal for your level, a flag for your guild, and your Free Fire server",
+    "A new logo, a Settings page, and the app now speaks English too"
   ]
 }

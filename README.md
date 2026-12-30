@@ -8,13 +8,13 @@
 L’application Android qui réunit les joueurs de Free Fire.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.4.0-FFB21A?style=for-the-badge&labelColor=0B0808" alt="Version 1.4.0">
+  <img src="https://img.shields.io/badge/version-1.5.0-FFB21A?style=for-the-badge&labelColor=0B0808" alt="Version 1.5.0">
   <img src="https://img.shields.io/badge/Android-7.0_et_plus-FF7A08?style=for-the-badge&labelColor=0B0808&logo=android&logoColor=FFB21A" alt="Android 7.0 et plus">
   <img src="https://img.shields.io/badge/gratuit-sans_pub-FFB21A?style=for-the-badge&labelColor=0B0808" alt="Gratuit, sans publicité">
 </p>
 
 <p align="center">
-  <a href="https://github.com/RomaricDevWeb/ff-playlink-app/raw/main/ff-playlink-1.4.0.apk"><img src="images/telecharger.png" alt="Télécharger l’APK de FF PLAYLINK" width="360"></a><br>
+  <a href="https://github.com/RomaricDevWeb/ff-playlink-app/raw/main/ff-playlink-1.5.0.apk"><img src="images/telecharger.png" alt="Télécharger l’APK de FF PLAYLINK" width="360"></a><br>
   <sub><a href="#installer">Comment l’installer ?</a> · <a href="#télécharger">Toutes les versions</a></sub>
 </p>
 
@@ -88,25 +88,26 @@ Les mises à jour s’installent par-dessus, sans rien perdre : l’application 
 
 ## Télécharger
 
-**Nouveautés de la 1.4.0**
+**Nouveautés de la 1.5.0**
 
-- Messages vocaux : garde le doigt sur le micro et parle, dans tes discussions et tes groupes
-- Partager ta carte marche de nouveau, même avec ta propre photo
-- Photos : elles arrivent seules, même quand le réseau est faible
-- Radar plus rapide : les joueurs proches apparaissent en quelques secondes
-- Squad express, rendez-vous de guilde, et on dit bien « une squad » partout
+- Le fil est ouvert à tous, photos comprises ; choisis « Mes amis » quand tu préfères
+- Inscription plus simple : plus besoin de confirmer ton adresse e-mail
+- « Je viens » ouvre une discussion pour organiser la partie
+- Profil : une médaille pour ton niveau, un drapeau pour ta guilde, et ton serveur Free Fire
+- Un nouveau logo, une page Paramètres, et l’application parle aussi anglais
 
 | Version | Date | Taille | Fichier |
 |---|---|---|---|
+| **1.5.0** | 30 décembre 2026 | 26 Mo | [⬇️ ff-playlink-1.5.0.apk](https://github.com/RomaricDevWeb/ff-playlink-app/raw/main/ff-playlink-1.5.0.apk) |
 | **1.4.0** | 29 décembre 2026 | 26 Mo | [⬇️ ff-playlink-1.4.0.apk](https://github.com/RomaricDevWeb/ff-playlink-app/raw/main/ff-playlink-1.4.0.apk) |
 | **1.3.0** | 29 décembre 2026 | 26 Mo | [⬇️ ff-playlink-1.3.0.apk](https://github.com/RomaricDevWeb/ff-playlink-app/raw/main/ff-playlink-1.3.0.apk) |
 
 <details>
 <summary>Vérifier le fichier téléchargé</summary>
 
-Empreinte SHA-256 de la 1.4.0 :
+Empreinte SHA-256 de la 1.5.0 :
 
-`af6dc350e732ee5174a1001c98eeb6019bc98cb072bc6e2945f89abda90d092b`
+`cd0aa9212384013c63eec216bba67b78e33d3ec98eb20d1b7a123064400a31ea`
 
 </details>
 
