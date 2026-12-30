@@ -1,0 +1,44 @@
+# Range chaque nouvelle version dans « Sorties », avec son APK, dès que version.json change.
+name: Sorties
+
+on:
+  push:
+    branches: [main]
+    paths: [version.json, .github/workflows/sorties.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sortie:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Créer la sortie si elle n'existe pas encore
+        run: |
+          set -euo pipefail
+          nom=$(jq -r .name version.json)
+          apk="ff-playlink-$nom.apk"
+          test -f "$apk"
+          if gh release view "v$nom" > /dev/null 2>&1; then
+            echo "La $nom est déjà dans les sorties."
+            exit 0
+          fi
+          {
+            echo "**Télécharge \`$apk\` ci-dessous, puis installe-le par-dessus l’ancienne version : tu ne perds rien.**"
+            echo
+            echo "## Nouveautés"
+            jq -r '.notes[] | "- " + .' version.json
+            if jq -e '.notesEn' version.json > /dev/null; then
+              echo
+              echo "## What’s new"
+              jq -r '.notesEn[] | "- " + .' version.json
+            fi
+            echo
+            echo "SHA-256 : \`$(sha256sum "$apk" | cut -d' ' -f1)\`"
+          } > /tmp/notes.md
+          gh release create "v$nom" "$apk" --target "$GITHUB_SHA" --title "FF PLAYLINK $nom" --notes-file /tmp/notes.md --latest
