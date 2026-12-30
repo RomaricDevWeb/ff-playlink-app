@@ -1,19 +1,19 @@
 {
-  "code": 17,
+  "code": 19,
   "minimum": 0,
-  "name": "1.5.0",
+  "name": "1.5.1",
   "notes": [
-    "Le fil est ouvert à tous, photos comprises ; choisis « Mes amis » quand tu préfères",
-    "Inscription plus simple : plus besoin de confirmer ton adresse e-mail",
-    "« Je viens » ouvre une discussion pour organiser la partie",
-    "Profil : une médaille pour ton niveau, un drapeau pour ta guilde, et ton serveur Free Fire",
-    "Un nouveau logo, une page Paramètres, et l’application parle aussi anglais"
+    "Communauté de guilde : réunis tes groupes au même endroit, avec une page d’annonces pour tout le monde",
+    "Cherche une guilde et demande à y entrer, ou ouvre la tienne : adultes et mineurs y sont séparés",
+    "Ta guilde a son profil : ta propre photo ou son étendard, et un « À propos »",
+    "Quand un ami publie, tu reçois une notification ; ça se coupe dans Paramètres, Mes notifications",
+    "Dans tes messages, vois qui est en train d’écrire ou d’enregistrer un message vocal"
   ],
   "notesEn": [
-    "The feed is open to everyone, photos included; choose “My friends” when you prefer",
-    "Easier sign-up: no need to confirm your email address any more",
-    "“I’m in” opens a chat to set up the game",
-    "Profile: a medal for your level, a flag for your guild, and your Free Fire server",
-    "A new logo, a Settings page, and the app now speaks English too"
+    "Guild community: bring your groups together in one place, with an announcements page for everyone",
+    "Search for a guild and ask to join, or open yours: adults and minors are kept apart",
+    "Your guild has its own profile: your own photo or its banner, and an “About”",
+    "When a friend posts, you get a notification; turn it off in Settings, My notifications",
+    "In your messages, see who is typing or recording a voice message"
   ]
 }
